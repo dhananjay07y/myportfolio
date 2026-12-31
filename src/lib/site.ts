@@ -10,7 +10,7 @@ export const site = {
   location: 'Lucknow, Uttar Pradesh, India',
   timeZone: 'Asia/Kolkata', // inferred from location
   timeZoneLabel: 'IST',     // inferred from location
-  url: 'PLACEHOLDER_URL',   // e.g. your Vercel deployment URL
+  url: 'https://vercel.app',   // e.g. your Vercel deployment URL
   tagline: 'Java Developer | Full Stack Developer | AI & ML Enthusiast',
   roles: [
     'Java Developer',

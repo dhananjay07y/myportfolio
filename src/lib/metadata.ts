@@ -30,7 +30,7 @@ export const siteMetadata: Metadata = {
   ],
   creator: 'Dhananjay Yadav',
   metadataBase:
-    process.env.NEXT_PUBLIC_SITE_URL && process.env.NEXT_PUBLIC_SITE_URL !== 'PLACEHOLDER_URL'
+    process.env.NEXT_PUBLIC_SITE_URL && process.env.NEXT_PUBLIC_SITE_URL !== 'https://vercel.app'
       ? new URL(process.env.NEXT_PUBLIC_SITE_URL)
       : undefined, // provide your deployment URL via NEXT_PUBLIC_SITE_URL env var
   alternates: {
@@ -40,7 +40,7 @@ export const siteMetadata: Metadata = {
     title: 'Dhananjay Yadav | Java Developer & Full Stack Developer',
     description:
       'Java Developer and Full Stack Developer from Lucknow, India. Building web applications with Java, Servlet, JSP, and MySQL. Exploring AI & ML.',
-    url: 'PLACEHOLDER_URL',
+    url: 'https://vercel.app',
     siteName: 'Dhananjay Yadav Portfolio',
     images: [
       {
